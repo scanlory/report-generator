@@ -1,0 +1,46 @@
+Test Name,TESTNAME,,,
+DateTime,2026-01-12 18:30:00,,,
+Done By,TEST OPERATOR,,,
+Device,880,,,
+Device Serial Number,P123456,,,
+Device Model Number,840PL-HD,,,
+Test Mode,Automatic,,,
+,,,,
+OverCurrent,150uA,,,
+OverVoltage,4kV,,,
+Channel Type,GST,DAR (IR_1min/IR_30s),,
+Measurement Type,DC,,,
+DAR (IR_1min/IR_30s),1,,,
+PI (IR_10min/IR_1min),0,,,
+Last IR,123456,M?,,
+Step 1,"Steps(rampRate=0.5,voltage=3.6,dwellTimeInSeconds=60)",,,
+Step 2,"Steps(rampRate=0.5,voltage=0.5,dwellTimeInSeconds=30)",,,
+,,,,
+Test Result,Test Complete,,,
+Elapsed Time,100.123s,,,
+Max Voltage,3.71kV,,,
+Max Current,1.12345uA,,,
+,,,,
+Voltage(kV),Current(uA),Time(s),,Resistance(M?)
+0.2,0.123,0.80,,1626.01626
+0.6,1.010,1.60,,594.0594059
+1.2,1.099,2.40,,1092.067709
+1.6,1.156,3.20,,1383.985972
+2.2,1.164,4.00,,1889.253495
+2.6,1.236,4.80,,2104.349956
+3.2,1.287,5.60,,2486.523695
+3.6,1.319,6.40,,2729.557235
+3.7,1.322,7.20,,2798.770991
+3.7,1.392,8.00,,2657.630373
+3.7,1.474,8.80,,2509.966861
+3.7,1.478,9.60,,2503.134052
+3.7,1.524,10.40,,2428.190887
+3.7,1.582,11.20,,2338.289502
+3.6,1.598,12.00,,2252.700061
+3.2,1.679,12.80,,1905.778401
+2.6,0.123,13.60,,21138.21138
+2.2,0.123,14.40,,17886.17886
+1.6,0.123,15.20,,13008.13008
+1.2,0.123,16.00,,9756.097561
+0.6,0.050,16.80,,12000
+0.2,0.110,17.60,,1818.181818
